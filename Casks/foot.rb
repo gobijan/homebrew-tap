@@ -5,7 +5,7 @@ cask "foot" do
 
   url "https://github.com/gobijan/shoe/releases/download/#{version}/foot-#{version}.zip"
   name "foot"
-  desc "Renamed to Shoe — fast, native macOS persistent terminal & multiplexer"
+  desc "Renamed to Shoe: fast, native macOS persistent terminal & multiplexer"
   homepage "https://screenisland.com/shoe/"
 
   deprecate! date: "2026-12-07", because: "has been renamed to Shoe; run `brew uninstall --cask foot && brew install --cask gobijan/tap/shoe`"
