@@ -6,25 +6,25 @@ cask "usetix" do
     end
   end
 
-  version "0.14.0"
+  version "0.15.0"
 
   on_macos do
     on_arm do
-      sha256 "8373a48f85adfca747b7465d35ff4cca5fb91c5720eb20139e7c97b9dc37e2fc"
+      sha256 "ccd5457a50a2cf3ac99aedfb9ae42851ac62df91ccc6dc9cee1781f9aeae12e9"
       url "https://github.com/gobijan/usetix-cli/releases/download/v#{version}/usetix_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6edf68cbc7a4d83db06eafbc8a2e7415c7e64cc3982e964c312aba081671a493"
+      sha256 "6e2726c56f5bc3800b426ee95f5f5112e002791b1657b45de9c35cea1b03c473"
       url "https://github.com/gobijan/usetix-cli/releases/download/v#{version}/usetix_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "5acc0e34b61c36f87e0aab133efd0309dfedbbd5acb17d80db74d581c15a674b"
+      sha256 "dc0f1c21b78d6398eb8138c40e0af38feb6c935e50ea38fe183548a98bb5471c"
       url "https://github.com/gobijan/usetix-cli/releases/download/v#{version}/usetix_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a3a80b90b01ae82460736294918d609ac891c5147b942d74f681ba431b3a9c95"
+      sha256 "02a101df2c029a6ea85ada1b2412154f3e9307e6fa76d205eb744da00e8731e1"
       url "https://github.com/gobijan/usetix-cli/releases/download/v#{version}/usetix_#{version}_linux_amd64.tar.gz"
     end
   end
